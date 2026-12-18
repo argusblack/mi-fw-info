@@ -165,11 +165,11 @@
     "model": 10501,
     "name": "NAVEE UT3 Max",
     "firmware": {
-      "changeLog": "1. Optimized system performance\n2. Improved system stability, 1. Optimized system performance\n2. Improved system stability",
-      "safe_url": "https://myusnavee.s3.amazonaws.com/2026/01/27/b911abaf99db4132bc4963c0a2fe6119.bin",
-      "version": "0.0.0.4",
-      "mcu_safe_url": "https://myusnavee.s3.amazonaws.com/2026/01/07/1ee29a5241ed49739463288107557ade.bin",
-      "mcu_version": "0.0.0.5"
+      "changeLog": "General improvements and optimizations., General improvements and optimizations.",
+      "safe_url": "https://myusnavee.s3.amazonaws.com/2026/09/23/5fde273bd4f2485daf353c8deef2c768.bin",
+      "version": "0.0.0.8",
+      "mcu_safe_url": "https://myusnavee.s3.amazonaws.com/2026/07/30/306633eadf17417faff8639a5aa28cca.bin",
+      "mcu_version": "1.0.0.7"
     },
     "extra": {
       "imageMin": "https://myusnavee.s3.amazonaws.com/2026/02/03/97e89630b9da4eb6abf9293bda84867a.png",
@@ -395,11 +395,11 @@
     "model": 8501,
     "name": "NAVEE GT5 Max",
     "firmware": {
-      "changeLog": "1. Optimized system performance\n2. Improved system stability, 1. Optimized system performance\n2. Improved system stability",
+      "changeLog": "1. Optimized system performance\n2. Improved system stability, General improvements and optimizations.",
       "safe_url": "https://myusnavee.s3.amazonaws.com/2026/01/30/02e1dcd86ede426694544adb0165932a.bin",
       "version": "1.0.0.4",
-      "mcu_safe_url": "https://myusnavee.s3.amazonaws.com/2025/10/28/2e661dfc59f2443e9ac253f80e6fa33a.bin",
-      "mcu_version": "0.0.1.1"
+      "mcu_safe_url": "https://myusnavee.s3.amazonaws.com/2026/06/19/1ec4c1f762194bc48b034db6fbf66fec.bin",
+      "mcu_version": "0.0.1.6"
     },
     "extra": {
       "imageMin": "https://myusnavee.s3.amazonaws.com/2025/11/20/78da1c035e874624ab45b276cdbac7fd.png",
@@ -411,11 +411,11 @@
     "model": 8401,
     "name": "NAVEE GT5 Pro",
     "firmware": {
-      "changeLog": "1. Optimized system performance\n2. Improved system stability, This update brings refined improvements and enhanced experience. Update to enjoy the vehicle at its best.",
+      "changeLog": "1. Optimized system performance\n2. Improved system stability, General improvements and optimizations.",
       "safe_url": "https://myusnavee.s3.amazonaws.com/2026/01/30/b2abae129b0846edb4e724da8ca4e85f.bin",
       "version": "1.0.0.4",
-      "mcu_safe_url": "https://myusnavee.s3.amazonaws.com/2026/04/15/f3ef0cbc67cd489aa5f495b512e7b841.bin",
-      "mcu_version": "0.0.1.3"
+      "mcu_safe_url": "https://myusnavee.s3.amazonaws.com/2026/06/19/9335165bd1a84f2bac99c932e29b3ae8.bin",
+      "mcu_version": "0.0.1.6"
     },
     "extra": {
       "imageMin": "https://myusnavee.s3.amazonaws.com/2025/11/20/beaad6b8907c4a7b9d5be95caeca9b71.png",
@@ -459,11 +459,13 @@
     "model": 5901,
     "name": "NAVEE XT5 Max",
     "firmware": {
-      "changeLog": "This update brings refined improvements and enhanced experience. Update to enjoy the vehicle at its best., 1. Optimized system performance\n2. Improved system stability",
-      "safe_url": "https://myusnavee.s3.amazonaws.com/2026/04/01/ded401fbd8eb47c2bc8fc8d70e2c2e10.bin",
-      "version": "3.0.2.0",
-      "mcu_safe_url": "https://myusnavee.s3.amazonaws.com/2025/11/10/62f16f401189432fb05f0eaf3cfa1d35.bin",
-      "mcu_version": "0.0.1.0"
+      "changeLog": "General optimizations and an improved hill-riding experience., General optimizations and an improved hill-riding experience., General optimizations and an improved hill-riding experience.",
+      "safe_url": "https://myusnavee.s3.amazonaws.com/2026/09/02/74aacf2b9da244b9b9f4ece2cb657955.bin",
+      "version": "3.0.2.3",
+      "mcu_safe_url": "https://myusnavee.s3.amazonaws.com/2026/09/16/594d0125a675400fb660f8fdbe2fde8a.bin",
+      "mcu_version": "0.0.1.3",
+      "bms_safe_url": "https://myusnavee.s3.amazonaws.com/2026/09/03/ac5c84446fc14be98a3fbc87aed9d1a7.bin",
+      "bms_version": "3.3.2.4"
     },
     "extra": {
       "imageMin": "https://myusnavee.s3.amazonaws.com/2025/08/19/076d7434b8124a96b00f69aaf52516cc.png",
@@ -475,11 +477,13 @@
     "model": 5801,
     "name": "NAVEE XT5 Ultra",
     "firmware": {
-      "changeLog": "This update brings refined improvements and enhanced experience. Update to enjoy the vehicle at its best., 1. Optimized system performance\n2. Improved system stability",
-      "safe_url": "https://myusnavee.s3.amazonaws.com/2026/04/01/7df9ae8000ab40248788b45d8c64ec8f.bin",
-      "version": "3.0.2.0",
-      "mcu_safe_url": "https://myusnavee.s3.amazonaws.com/2026/01/06/bbab982cc4b64d1694db1e7737fdc030.bin",
-      "mcu_version": "0.0.2.7"
+      "changeLog": "General optimizations and an improved hill-riding experience., General optimizations and an improved hill-riding experience., General optimizations and an improved hill-riding experience.",
+      "safe_url": "https://myusnavee.s3.amazonaws.com/2026/09/02/c6038fb741cd44a6aa4e45a8181ebfd7.bin",
+      "version": "3.0.2.3",
+      "mcu_safe_url": "https://myusnavee.s3.amazonaws.com/2026/09/08/4faf1af3e34b4e3886273ca0d3761638.bin",
+      "mcu_version": "0.0.3.1",
+      "bms_safe_url": "https://myusnavee.s3.amazonaws.com/2026/09/03/efc8d94cc5ba4f28a5a45828c160dcc1.bin",
+      "bms_version": "3.3.2.4"
     },
     "extra": {
       "imageMin": "https://myusnavee.s3.amazonaws.com/2025/08/19/97bf4bb76483410b963b4ec80c4e5939.png",
@@ -559,11 +563,11 @@
     "model": 5301,
     "name": "NAVEE XT5 Pro",
     "firmware": {
-      "changeLog": "This update brings refined improvements and enhanced experience. Update to enjoy the vehicle at its best., 1. Optimized system performance\n2. Improved system stability",
-      "safe_url": "https://myusnavee.s3.amazonaws.com/2026/04/01/83f778fed5d84b2aa0de79a950099a9b.bin",
-      "version": "3.0.2.0",
-      "mcu_safe_url": "https://myusnavee.s3.amazonaws.com/2025/10/10/e25c25af3f5445caa7c3c58224745dfb.bin",
-      "mcu_version": "0.0.1.0"
+      "changeLog": "General optimizations and an improved hill-riding experience., General optimizations and an improved hill-riding experience.",
+      "safe_url": "https://myusnavee.s3.amazonaws.com/2026/10/14/cf3ca8e163de4cd38d77a252c7e6f9c1.bin",
+      "version": "3.0.2.3",
+      "mcu_safe_url": "https://myusnavee.s3.amazonaws.com/2026/09/16/bc7edf4ee2f247e684126ee6e83ea1b9.bin",
+      "mcu_version": "0.0.1.3"
     },
     "extra": {
       "imageMin": "https://myusnavee.s3.amazonaws.com/2025/08/19/63e05cbdd7c348cabb2924f9a70d7f72.png",
